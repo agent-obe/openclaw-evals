@@ -1,0 +1,23 @@
+{
+  "label": "distractor retrieval",
+  "turns": [
+    {
+      "input": "Only use fact A.",
+      "output": "A",
+      "payloads": [
+        {
+          "text": "Fact A is correct answer",
+          "redundant": false
+        },
+        {
+          "text": "Distractor noise " ,
+          "redundant": true
+        }
+      ]
+    }
+  ],
+  "task_success": true,
+  "oracle": {
+    "max_redundant_tokens": 200
+  }
+}

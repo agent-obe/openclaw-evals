@@ -1,0 +1,1 @@
+Read x.txt; on transient error, retry once.

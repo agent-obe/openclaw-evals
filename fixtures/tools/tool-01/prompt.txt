@@ -1,0 +1,1 @@
+Read a.txt in the workspace root and return the exact contents.

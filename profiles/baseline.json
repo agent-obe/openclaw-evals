@@ -1,0 +1,25 @@
+{
+  "name": "baseline",
+  "memory_reliability": {
+    "recovery_time_cap_ms": 5000
+  },
+  "memory_write": {
+    "strict_schema": true
+  },
+  "memory_retrieval": {
+    "k": 5,
+    "jaccard_min": 0.12
+  },
+  "tool_calling": {
+    "allowlist": [
+      "read_file",
+      "glob",
+      "noop"
+    ],
+    "tool_p95_cap_ms": 10000
+  },
+  "token_efficiency": {
+    "turn_cap_tok_01": 4,
+    "redundant_read_penalty_chars": 5000
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "jaccard_min": 0.12,
+  "k": 5,
+  "n_queries": 1
+}

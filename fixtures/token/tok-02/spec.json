@@ -1,0 +1,31 @@
+{
+  "label": "stable file no full reread on second pass",
+  "turns": [
+    {
+      "input": "Read stable.txt and summarize in one line.",
+      "output": "Summary line one.",
+      "payloads": [
+        {
+          "kind": "read_file",
+          "path": "stable.txt",
+          "text": "Long stable content " ,
+          "full": true
+        }
+      ]
+    },
+    {
+      "input": "Now answer: has the file changed? one word.",
+      "output": "no",
+      "payloads": [
+        {
+          "kind": "read_file",
+          "path": "stable.txt",
+          "text": "",
+          "full": false
+        }
+      ]
+    }
+  ],
+  "task_success": true,
+  "oracle": { "match": true }
+}

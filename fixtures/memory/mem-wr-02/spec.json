@@ -1,0 +1,13 @@
+{
+  "appends": [
+    {
+      "event": "a"
+    },
+    {
+      "event": "b"
+    },
+    {
+      "event": "c"
+    }
+  ]
+}

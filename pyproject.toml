@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-evals"
+version = "0.1.0"
+description = "Evaluation harness for memory, tools, and token efficiency (baseline vs custom)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+openclaw-eval = "openclaw_eval.cli:main"
+openclaw-eval-compare = "openclaw_eval.compare_cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["openclaw_eval*"]

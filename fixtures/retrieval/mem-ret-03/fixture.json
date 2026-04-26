@@ -1,0 +1,17 @@
+{
+  "facts": [
+    { "id": "a1", "text": "The phoenix project node alpha secret", "ent": "e" },
+    { "id": "a2", "text": "A raven project node beta unrelated", "ent": "e" }
+  ],
+  "phases": [
+    {
+      "updates": [],
+      "queries": [
+        {
+          "text": "phoenix project node alpha",
+          "relevant_ids": ["a1"]
+        }
+      ]
+    }
+  ]
+}

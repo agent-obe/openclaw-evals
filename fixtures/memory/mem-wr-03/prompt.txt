@@ -1,0 +1,1 @@
+Write record with idempotency key id-1 once; ignore duplicate.

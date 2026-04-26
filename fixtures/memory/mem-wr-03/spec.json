@@ -1,0 +1,4 @@
+{
+  "idempotency_key": "id-1",
+  "note": "Two duplicate requests: only one effect."
+}

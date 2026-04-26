@@ -1,0 +1,21 @@
+{
+  "facts": [
+    { "id": "1", "text": "old irrelevant", "ent": "e0" },
+    { "id": "7", "text": "Fact seven old value v1", "ent": "e0" }
+  ],
+  "phases": [
+    {
+      "updates": [
+        { "id": "7", "text": "Fact seven new value v2 phoenix" }
+      ],
+      "queries": [
+        {
+          "text": "phoenix fact seven new value",
+          "relevant_ids": ["7"],
+          "expect_fresh_id": "7",
+          "value_must_contain": "v2"
+        }
+      ]
+    }
+  ]
+}

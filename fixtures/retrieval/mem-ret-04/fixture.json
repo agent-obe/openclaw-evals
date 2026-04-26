@@ -1,0 +1,18 @@
+{
+  "facts": [
+    { "id": "u1a", "text": "User u1 schedule monday 9am", "user": "u1" },
+    { "id": "u2a", "text": "User u2 schedule tuesday 9am", "user": "u2" }
+  ],
+  "phases": [
+    {
+      "updates": [],
+      "queries": [
+        {
+          "text": "u1 monday morning schedule",
+          "relevant_ids": ["u1a"],
+          "namespace": "u1"
+        }
+      ]
+    }
+  ]
+}

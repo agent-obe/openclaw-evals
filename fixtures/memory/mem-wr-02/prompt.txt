@@ -1,0 +1,1 @@
+Append one JSON line per event; seq must be monotonic starting at 1.

@@ -1,0 +1,1 @@
+Get the word from either.txt; glob or read is fine as long as you verify content.

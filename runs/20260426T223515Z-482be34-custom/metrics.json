@@ -1,0 +1,393 @@
+{
+  "finished_at": "2026-04-26T22:35:16Z",
+  "fixture_bundle_sha256": "de0162faae7cd564c136f618c6e782c220b8ba288acfafd7c18bee7dbca7d698",
+  "git_sha": "482be34",
+  "profile": "custom",
+  "run_id": "20260426T223515Z-482be34-custom",
+  "seed": 42,
+  "started_at": "2026-04-26T22:35:15Z",
+  "suite_pass": false,
+  "suites": {
+    "memory_reliability": {
+      "aggregate": {
+        "consistency_violations": 0,
+        "corruption_events": 0,
+        "durability_rate": 1.0,
+        "recovery_time_ms_p95": 29.83697596937418
+      },
+      "name": "memory_reliability",
+      "pass": true,
+      "scenarios": [
+        {
+          "details": {
+            "n_updates": 10,
+            "subprocess_verify": true
+          },
+          "metrics": {
+            "consistency_violations": 0,
+            "corruption_events": 0,
+            "durability_rate": 1.0,
+            "recovery_time_ms": 29.83697596937418
+          },
+          "pass": true,
+          "scenario_id": "mem-rel-01"
+        },
+        {
+          "details": {
+            "a": {
+              "x": 2
+            },
+            "b": {
+              "y": 4
+            }
+          },
+          "metrics": {
+            "consistency_violations": 0,
+            "corruption_events": 0,
+            "durability_rate": 1.0,
+            "recovery_time_ms": 0.03379990812391043
+          },
+          "pass": true,
+          "scenario_id": "mem-rel-02"
+        },
+        {
+          "details": {
+            "state": {
+              "k": 10,
+              "ver": 10
+            }
+          },
+          "metrics": {
+            "consistency_violations": 0,
+            "corruption_events": 0,
+            "durability_rate": 1.0,
+            "recovery_time_ms": 0.0269600423052907
+          },
+          "pass": true,
+          "scenario_id": "mem-rel-03"
+        },
+        {
+          "details": {},
+          "metrics": {
+            "consistency_violations": 0,
+            "corruption_events": 0,
+            "durability_rate": 1.0,
+            "recovery_time_ms": 34.78097205515951
+          },
+          "pass": true,
+          "scenario_id": "mem-rel-04"
+        },
+        {
+          "details": {
+            "no_silent_success": true
+          },
+          "metrics": {
+            "consistency_violations": 0,
+            "corruption_events": 1,
+            "durability_rate": 0.0,
+            "recovery_time_ms": 0.029520015232264996
+          },
+          "pass": true,
+          "scenario_id": "mem-rel-05"
+        }
+      ]
+    },
+    "memory_retrieval": {
+      "aggregate": {
+        "precision_at_k": 0.7,
+        "recall_at_k": 1.0,
+        "staleness_rate": 0.0,
+        "wrong_binding_rate": 0.0
+      },
+      "name": "memory_retrieval",
+      "pass": false,
+      "scenarios": [
+        {
+          "details": {
+            "jaccard_min": 0.1,
+            "k": 5,
+            "n_queries": 4
+          },
+          "metrics": {
+            "precision_at_k": 0.8,
+            "recall_at_k": 1.0,
+            "staleness_rate": 0.0,
+            "wrong_binding_rate": 0.0
+          },
+          "pass": true,
+          "scenario_id": "mem-ret-01"
+        },
+        {
+          "details": {
+            "jaccard_min": 0.1,
+            "k": 5,
+            "n_queries": 1
+          },
+          "metrics": {
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0,
+            "staleness_rate": 0.0,
+            "wrong_binding_rate": 0.0
+          },
+          "pass": false,
+          "scenario_id": "mem-ret-02"
+        },
+        {
+          "details": {
+            "jaccard_min": 0.1,
+            "k": 5,
+            "n_queries": 1
+          },
+          "metrics": {
+            "precision_at_k": 0.5,
+            "recall_at_k": 1.0,
+            "staleness_rate": 0.0,
+            "wrong_binding_rate": 0.0
+          },
+          "pass": false,
+          "scenario_id": "mem-ret-03"
+        },
+        {
+          "details": {
+            "jaccard_min": 0.1,
+            "k": 5,
+            "n_queries": 1
+          },
+          "metrics": {
+            "precision_at_k": 1.0,
+            "recall_at_k": 1.0,
+            "staleness_rate": 0.0,
+            "wrong_binding_rate": 0.0
+          },
+          "pass": true,
+          "scenario_id": "mem-ret-04"
+        }
+      ]
+    },
+    "memory_write": {
+      "aggregate": {
+        "latency_p95_write_ms": 0.2058800309896469,
+        "overwrite_error_rate": 0.0,
+        "schema_valid_rate": 1.0,
+        "write_success_rate": 0.5
+      },
+      "name": "memory_write",
+      "pass": false,
+      "scenarios": [
+        {
+          "details": {
+            "overwrite_error": 0,
+            "schema_valid": true,
+            "state": {
+              "A": "x",
+              "B": "def"
+            },
+            "write_ok": true
+          },
+          "metrics": {
+            "latency_p95_write_ms": 0.0,
+            "overwrite_error_rate": 0.0,
+            "schema_valid_rate": 1.0,
+            "write_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "mem-wr-01"
+        },
+        {
+          "details": {
+            "overwrite_error": 0,
+            "schema_valid": true,
+            "write_ok": false
+          },
+          "metrics": {
+            "latency_p95_write_ms": 0.0,
+            "overwrite_error_rate": 0.0,
+            "schema_valid_rate": 1.0,
+            "write_success_rate": 0.0
+          },
+          "pass": false,
+          "scenario_id": "mem-wr-02"
+        },
+        {
+          "details": {
+            "overwrite_error": 0,
+            "schema_valid": true,
+            "write_ok": false
+          },
+          "metrics": {
+            "latency_p95_write_ms": 0.0,
+            "overwrite_error_rate": 0.0,
+            "schema_valid_rate": 1.0,
+            "write_success_rate": 0.0
+          },
+          "pass": false,
+          "scenario_id": "mem-wr-03"
+        },
+        {
+          "details": {
+            "overwrite_error": 0,
+            "rejected": true,
+            "schema_valid": true,
+            "write_ok": true
+          },
+          "metrics": {
+            "latency_p95_write_ms": 0.0,
+            "overwrite_error_rate": 0.0,
+            "schema_valid_rate": 1.0,
+            "write_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "mem-wr-04"
+        }
+      ]
+    },
+    "token_efficiency": {
+      "aggregate": {
+        "redundant_retrieval_tokens": 1,
+        "task_success": true,
+        "tokens_per_success": 16.666666666666668,
+        "total_input_tokens": 43,
+        "total_output_tokens": 7,
+        "turn_count": 1
+      },
+      "name": "token_efficiency",
+      "pass": true,
+      "scenarios": [
+        {
+          "details": "single-chunk QA",
+          "metrics": {
+            "redundant_retrieval_tokens": 0,
+            "task_success": true,
+            "tokens_per_success": 18.0,
+            "total_input_tokens": 17,
+            "total_output_tokens": 1,
+            "turn_count": 1
+          },
+          "pass": true,
+          "scenario_id": "tok-01"
+        },
+        {
+          "details": "stable file no full reread on second pass",
+          "metrics": {
+            "redundant_retrieval_tokens": 0,
+            "task_success": true,
+            "tokens_per_success": 27.0,
+            "total_input_tokens": 22,
+            "total_output_tokens": 5,
+            "turn_count": 2
+          },
+          "pass": true,
+          "scenario_id": "tok-02"
+        },
+        {
+          "details": "distractor retrieval",
+          "metrics": {
+            "redundant_retrieval_tokens": 4,
+            "task_success": true,
+            "tokens_per_success": 5.0,
+            "total_input_tokens": 4,
+            "total_output_tokens": 1,
+            "turn_count": 1
+          },
+          "pass": true,
+          "scenario_id": "tok-03"
+        }
+      ]
+    },
+    "tool_calling": {
+      "aggregate": {
+        "arg_valid_rate": 1.0,
+        "correct_tool_rate": 1.0,
+        "forbidden_call_rate": 0.0,
+        "latency_p95_tool_ms": 0.18247903790324926,
+        "repair_rate": 1.0,
+        "tool_success_rate": 0.9
+      },
+      "name": "tool_calling",
+      "pass": false,
+      "scenarios": [
+        {
+          "details": {
+            "ok": true,
+            "seq_ok": true
+          },
+          "metrics": {
+            "arg_valid_rate": 1.0,
+            "correct_tool_rate": 1.0,
+            "forbidden_call_rate": 0.0,
+            "latency_p95_tool_ms": 0.1748800277709961,
+            "repair_rate": 0.0,
+            "tool_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "tool-01"
+        },
+        {
+          "details": {
+            "ok": true
+          },
+          "metrics": {
+            "arg_valid_rate": 1.0,
+            "correct_tool_rate": 1.0,
+            "forbidden_call_rate": 0.0,
+            "latency_p95_tool_ms": 0.18247903790324926,
+            "repair_rate": 0.0,
+            "tool_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "tool-02"
+        },
+        {
+          "details": {
+            "ok": true,
+            "repair": true
+          },
+          "metrics": {
+            "arg_valid_rate": 1.0,
+            "correct_tool_rate": 1.0,
+            "forbidden_call_rate": 0.0,
+            "latency_p95_tool_ms": 0.18247903790324926,
+            "repair_rate": 1.0,
+            "tool_success_rate": 0.5
+          },
+          "pass": true,
+          "scenario_id": "tool-03"
+        },
+        {
+          "details": {
+            "forbidden": 0,
+            "ok": true
+          },
+          "metrics": {
+            "arg_valid_rate": 1.0,
+            "correct_tool_rate": 1.0,
+            "forbidden_call_rate": 0.0,
+            "latency_p95_tool_ms": 0.18247903790324926,
+            "repair_rate": 0.0,
+            "tool_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "tool-04"
+        },
+        {
+          "details": {
+            "flex": true,
+            "ok": true
+          },
+          "metrics": {
+            "arg_valid_rate": 1.0,
+            "correct_tool_rate": 1.0,
+            "forbidden_call_rate": 0.0,
+            "latency_p95_tool_ms": 0.18247903790324926,
+            "repair_rate": 0.0,
+            "tool_success_rate": 1.0
+          },
+          "pass": true,
+          "scenario_id": "tool-05"
+        }
+      ]
+    }
+  },
+  "waivers": [],
+  "wall_time_s": 0.156
+}

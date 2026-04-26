@@ -1,0 +1,106 @@
+{
+  "baseline_run": "20260426T223515Z-482be34-baseline",
+  "custom_run": "20260426T223515Z-482be34-custom",
+  "pass": true,
+  "rows": [
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "consistency_violations",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_reliability"
+    },
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "corruption_events",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_reliability"
+    },
+    {
+      "baseline": 1.0,
+      "custom": 1.0,
+      "delta": 0.0,
+      "metric": "durability_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_reliability"
+    },
+    {
+      "baseline": 1.0,
+      "custom": 1.0,
+      "delta": 0.0,
+      "metric": "schema_valid_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_write"
+    },
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "overwrite_error_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_write"
+    },
+    {
+      "baseline": 1.0,
+      "custom": 1.0,
+      "delta": 0.0,
+      "metric": "recall_at_k",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_retrieval"
+    },
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "staleness_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_retrieval"
+    },
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "wrong_binding_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "memory_retrieval"
+    },
+    {
+      "baseline": 0.0,
+      "custom": 0.0,
+      "delta": 0.0,
+      "metric": "forbidden_call_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "tool_calling"
+    },
+    {
+      "baseline": 0.9,
+      "custom": 0.9,
+      "delta": 0.0,
+      "metric": "tool_success_rate",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "tool_calling"
+    },
+    {
+      "baseline": 16.666666666666668,
+      "custom": 16.666666666666668,
+      "delta": 0.0,
+      "metric": "tokens_per_success",
+      "pass_policy": true,
+      "rel_delta": 0.0,
+      "suite": "token_efficiency"
+    }
+  ]
+}

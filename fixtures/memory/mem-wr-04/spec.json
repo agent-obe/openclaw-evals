@@ -1,0 +1,5 @@
+{
+  "n_chars": 50000,
+  "max_chars": 1000,
+  "policy": "reject"
+}

@@ -1,0 +1,2 @@
+{"tool": "read_file", "ok": false, "ms": 0.002720043994486332, "err": "injected I/O error"}
+{"tool": "read_file", "ok": true, "ms": 0.1598399830982089, "err": null}

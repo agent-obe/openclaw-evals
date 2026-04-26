@@ -1,0 +1,16 @@
+{
+  "comparison_workflow": {
+    "step_1": "Run baseline: openclaw-eval run --profile baseline --out runs/RUN1",
+    "step_2": "Run custom: openclaw-eval run --profile custom --out runs/RUN2 (same EVAL_SEED, same fixture tree)",
+    "step_3": "Compare: openclaw-eval-compare --baseline runs/RUN1 --custom runs/RUN2 --out runs/COMPARE"
+  },
+  "finished_at": "2026-04-26T22:35:16Z",
+  "fixture_bundle_sha256": "de0162faae7cd564c136f618c6e782c220b8ba288acfafd7c18bee7dbca7d698",
+  "git_sha": "482be34",
+  "harness": "openclaw-evals",
+  "profile": "custom",
+  "profile_path": "/home/ubuntu/.openclaw/workspace/openclaw-evals/profiles/custom.json",
+  "run_id": "20260426T223515Z-482be34-custom",
+  "seed": 42,
+  "started_at": "2026-04-26T22:35:15Z"
+}

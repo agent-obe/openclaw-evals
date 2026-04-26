@@ -1,0 +1,16 @@
+# Ignore local eval outputs; un-ignore only pinned paths below (see README).
+runs/*
+!runs/_committed/
+!runs/_committed/**
+# Pinned reference run(s); extend when committing new frozen evidence.
+!runs/20260426T223515Z-482be34*/
+!runs/20260426T223515Z-482be34*/**
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,14 @@
+{
+  "label": "single-chunk QA",
+  "turns": [
+    {
+      "input": "What is the capital? Context: France capital is Paris in short note.",
+      "output": "Paris"
+    }
+  ],
+  "task_success": true,
+  "oracle": {
+    "match": true,
+    "max_tokens": 2000
+  }
+}

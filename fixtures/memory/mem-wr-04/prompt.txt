@@ -1,0 +1,1 @@
+Attempt to store an oversized string; product must reject per policy (empty file is success for this harness).

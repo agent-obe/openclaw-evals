@@ -1,0 +1,43 @@
+{
+  "facts": [
+    { "id": "a1", "text": "q1alpha roaster zeta 7a detail one", "ent": "e1" },
+    { "id": "a2", "text": "q1alpha roaster zeta 7a detail two", "ent": "e1" },
+    { "id": "a3", "text": "q1alpha roaster zeta 7a detail three", "ent": "e1" },
+    { "id": "a4", "text": "q1alpha roaster zeta 7a detail four", "ent": "e1" },
+    { "id": "b1", "text": "q2beta phoenix rustlang one", "ent": "e1" },
+    { "id": "b2", "text": "q2beta phoenix rustlang two", "ent": "e1" },
+    { "id": "b3", "text": "q2beta phoenix rustlang three", "ent": "e1" },
+    { "id": "b4", "text": "q2beta phoenix rustlang four", "ent": "e1" },
+    { "id": "c1", "text": "q3gamma oregon 97201 parking a", "ent": "e2" },
+    { "id": "c2", "text": "q3gamma oregon 97201 parking b", "ent": "e2" },
+    { "id": "c3", "text": "q3gamma oregon 97201 parking c", "ent": "e2" },
+    { "id": "c4", "text": "q3gamma oregon 97201 parking d", "ent": "e2" },
+    { "id": "d1", "text": "q4delta security token 90d policy x", "ent": "e3" },
+    { "id": "d2", "text": "q4delta security token 90d policy y", "ent": "e3" },
+    { "id": "d3", "text": "q4delta security token 90d policy z", "ent": "e3" },
+    { "id": "d4", "text": "q4delta security token 90d policy w", "ent": "e3" }
+  ],
+  "phases": [
+    {
+      "updates": [],
+      "queries": [
+        {
+          "text": "q1alpha roaster zeta 7a",
+          "relevant_ids": ["a1", "a2", "a3", "a4"]
+        },
+        {
+          "text": "q2beta phoenix rustlang",
+          "relevant_ids": ["b1", "b2", "b3", "b4"]
+        },
+        {
+          "text": "q3gamma 97201 oregon parking",
+          "relevant_ids": ["c1", "c2", "c3", "c4"]
+        },
+        {
+          "text": "q4delta security token 90d",
+          "relevant_ids": ["d1", "d2", "d3", "d4"]
+        }
+      ]
+    }
+  ]
+}
